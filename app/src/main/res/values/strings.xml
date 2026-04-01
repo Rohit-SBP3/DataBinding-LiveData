@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">DataBindingWithLiveData</string>
+    <string name="click_me">Click me!</string>
+    <string name="enter_the_quote_of_the_day">Enter the quote of the day!</string>
+</resources>
